@@ -7,7 +7,7 @@
 
 يمكنكم رؤية النتائج من الصور والفيديو بالأعلى.
  
-** الخطوة الأولى:**
+**الخطوة الأولى:**
  
  أولاً، يجب تجهيز بيئة العمل عن طريق تثبيت Oracle VM VirtualBox على نظام ويندوز 10.
 
@@ -22,7 +22,7 @@ _ بعد تنفيذ هذه الخطوات سيكون لدينا نظام ROS م�
  
  `$ roscore`
  
-**الخطوة الثانية: **
+**الخطوة الثانية:**
  
  * تجهيز بيئة عمل Catkin عبر الأوامر التالية على Terminal:
  
@@ -43,7 +43,7 @@ _ بعد تنفيذ هذه الخطوات سيكون لدينا نظام ROS م�
  
 _ الآن لدينا ملف بإسم catkin_ws يمكننا بداخله جلب الملفات اللازمة لذراع الروبوت _
  
-** الخطوة الثالثة:**
+**الخطوة الثالثة:**
  
  تحميل ملفات ذراع الروبوت على Github:
  
@@ -78,16 +78,19 @@ _الآن بيئة العمل لدينا جاهزة لتجربة تشغيل ال
  لتشغيل ذراع الروبوت على RViz & Gazebo 
 
 `$ roslaunch robot_arm_pkg check_motors.launch`
+
 `$ roslaunch robot_arm_pkg check_motors_gazebo.launch`
+
 `$ rosrun robot_arm_pkg joint_states_to_gazebo.py`
 
 ملاحظة قد تحتاج لتغيير الأذونات 
 
 `$ cd catkin/src/arduino_robot_arm/robot_arm_pkg/scripts`
+
 `$ sudo chmod +x joint_states_to_gazebo.py`
 
 
-** مصادر ساعدتني لتهيئة بيئة العمل **
+**مصادر ساعدتني لتهيئة بيئة العمل**
 
 https://www.youtube.com/watch?v=GBBQqiGvOSw
 
