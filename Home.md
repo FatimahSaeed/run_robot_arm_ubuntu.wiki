@@ -24,23 +24,20 @@
  
  * تجهيز بيئة عمل Catkin عبر الأوامر التالية على Terminal:
  
-`
-$ source /opt/ros/melodic/setup.bash
+`$ source /opt/ros/melodic/setup.bash`
  
-$ mkdir -p ~/catkin_ws/src
+`$ mkdir -p ~/catkin_ws/src`
 	
-$ cd ~/catkin_ws/
+`$ cd ~/catkin_ws/`
 	
-$ catkin_make
-`
+`$ catkin_make`
+
  
  ملاحظة قد تحتاج لجلب ملف bash عبر الأمر التالي:
 
-`
-$ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+`$ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc`
 	
-$ source ~/.bashrc
-`
+`$ source ~/.bashrc`
  
  الآن لدينا ملف بإسم catkin_ws يمكننا بداخله جلب الملفات اللازمة لذراع الروبوت 
  
@@ -56,19 +53,17 @@ $ source ~/.bashrc
  
  تثبيت الملحقات المطلوبة لتشغيل ذراع الروبوت:
  
-`
-$ cd ~/catkin_ws
+`$ cd ~/catkin_ws`
 	
-$ rosdep install --from-paths src --ignore-src -r -y
+`$ rosdep install --from-paths src --ignore-src -r -y`
 	
-$ sudo apt-get install ros-melodic-moveit
+`$ sudo apt-get install ros-melodic-moveit`
 	
-$ sudo apt-get install ros-melodic-joint-state-publisher ros-melodic-joint-state-publisher-gui
+`$ sudo apt-get install ros-melodic-joint-state-publisher ros-melodic-joint-state-publisher-gui`
 	
-$ sudo apt-get install ros-melodic-gazebo-ros-control joint-state-publisher
+`$ sudo apt-get install ros-melodic-gazebo-ros-control joint-state-publisher`
 	
-$ sudo apt-get install ros-melodic-ros-controllers ros-melodic-ros-control
-`
+`$ sudo apt-get install ros-melodic-ros-controllers ros-melodic-ros-control`
 
 لتفعيل حزمة الذراع `$ catkin_make`
  </div>
